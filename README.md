@@ -75,7 +75,7 @@ Administrators can:
 
 ### 🎨 User Interface
 
-- FreshNest Branding
+- Grocify Branding
 - Green and White Theme
 - Responsive React Interface
 - User-Friendly Navigation
@@ -220,10 +220,10 @@ Admin Dashboard
 
 ## 🏗️ Project Architecture
 
-FreshNest uses a full-stack architecture in which the frontend communicates with the backend through REST APIs.
+Grocify uses a full-stack architecture in which the frontend communicates with the backend through REST APIs.
 
 ```text
-       FreshNest Grocery Delivery
+       Grocify Grocery Delivery
                    |
                    v
             React Frontend
@@ -301,7 +301,7 @@ Grocery-Delivery-System/
 
 ## 🗄️ Database Overview
 
-FreshNest uses MySQL to store and manage application data.
+Grocify uses MySQL to store and manage application data.
 
 Depending on the implemented backend entities, the database may include tables for:
 
@@ -576,6 +576,6 @@ The screenshots below use GitHub-compatible Markdown image syntax. They will dis
 
 ## ⭐ Support
 
-If you find FreshNest interesting, consider starring the repository on GitHub.
+If you find Grocify interesting, consider starring the repository on GitHub.
 
 Thank you for checking out **Grocify – Grocery Delivery System!**
