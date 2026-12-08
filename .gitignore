@@ -1,0 +1,21 @@
+# Spring Boot
+backend/target/
+*.class
+*.log
+
+# React
+frontend/node_modules/
+frontend/build/
+frontend/.env
+frontend/.env.local
+
+# Secrets and environment files
+.env
+.env.local
+application-local.properties
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
