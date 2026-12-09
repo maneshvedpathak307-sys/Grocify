@@ -6,6 +6,12 @@ Grocify makes online grocery shopping convenient. Customers can browse grocery p
 
 ---
 
+## 🌐 Live Project
+
+[Grocify](https://mv-grocify.vercel.app)
+
+---
+
 ## 🚀 Project Overview
 
 Grocify provides a platform for customers to purchase grocery products online through a responsive web interface.
